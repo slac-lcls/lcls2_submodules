@@ -380,3 +380,31 @@ index 517cdc9..053fdcc 100644
  from lcls2_pgp_pcie_apps._DevRoot       import *
 +from lcls2_pgp_pcie_apps._I2CBus        import *
 +from lcls2_pgp_pcie_apps._Si570         import *
+diff --git a/firmware/submodules/axi-pcie-core/python/axipcie/_CmsProxy.py b/firmware/submodules/axi-pcie-core/python/axipcie/_CmsProxy.py
+index 0e26a2f..ec7c73a 100755
+--- a/firmware/submodules/axi-pcie-core/python/axipcie/_CmsProxy.py
++++ b/firmware/submodules/axi-pcie-core/python/axipcie/_CmsProxy.py
+@@ -35,6 +35,7 @@ class _Mailbox(pr.Device):
+             offset    = 0x28018,
+             bitSize   = 1,
+             bitOffset = 27,
++            verify    = False,
+         ))
+ 
+         self.add(pr.RemoteVariable(
+@@ -43,6 +44,7 @@ class _Mailbox(pr.Device):
+             offset    = 0x28018,
+             bitSize   = 1,
+             bitOffset = 26,
++            verify    = False,
+         ))
+ 
+         self.add(pr.RemoteVariable(
+@@ -61,6 +63,7 @@ class _Mailbox(pr.Device):
+             groups    = groups,
+             bitSize   = 1,
+             bitOffset = 5,
++            verify    = False,
+         ))
+ 
+         self.add(pr.RemoteVariable(
